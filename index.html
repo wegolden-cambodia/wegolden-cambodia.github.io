@@ -985,12 +985,16 @@ body{font-size:15.5px}
           <tr><th scope="row" data-i18n="t_unit">Balance shown in</th><td data-i18n="t_cents">US cents (1 USD = 100¢)</td><td>USD</td><td>USD</td></tr>
           <tr><th scope="row" data-i18n="t_spread">Spread</th><td data-i18n="t_fixsp">Fixed (FX, gold)</td><td data-i18n="t_fixsp">Fixed (FX, gold)</td><td data-i18n="t_raw">Raw</td></tr>
           <tr><th scope="row" data-i18n="t_comm">Commission</th><td>$0</td><td>$0</td><td data-i18n="t_5">$5 / lot (FX, metals)</td></tr>
-          <tr><th scope="row" data-i18n="t_lev">Leverage</th><td data-i18n="t_lvn">FX up to 1:1000 · gold 1:500</td><td data-i18n="t_lvn">FX up to 1:1000 · gold 1:500</td><td data-i18n="t_lvn">FX up to 1:1000 · gold 1:500</td></tr>
+          <tr><th scope="row" data-i18n="t_fxlev">Forex leverage</th><td data-i18n="t_fxlevv">Client-selectable, up to 1:1000</td><td data-i18n="t_fxlevv">Client-selectable, up to 1:1000</td><td data-i18n="t_fxlevv">Client-selectable, up to 1:1000</td></tr>
+          <tr><th scope="row" data-i18n="t_cfdlev">CFD leverage (gold 1:500, others)</th><td data-i18n="lt_fix">Fixed</td><td data-i18n="lt_fix">Fixed</td><td data-i18n="lt_fix">Fixed</td></tr>
+          <tr><th scope="row" data-i18n="t_news">Leverage cut during news</th><td class="hi" data-i18n="t_no">No</td><td class="hi" data-i18n="t_no">No</td><td class="hi" data-i18n="t_no">No</td></tr>
           <tr><th scope="row" data-i18n="t_swap">Overnight swap</th><td class="hi" data-i18n="t_sf">Swap-free</td><td class="hi" data-i18n="t_sf">Swap-free</td><td class="hi" data-i18n="t_sf">Swap-free</td></tr>
           <tr><th scope="row" data-i18n="t_bonus">20% Bonus</th><td data-i18n="t_noel">Not available</td><td data-i18n="t_el">Eligible</td><td data-i18n="t_el">Eligible</td></tr>
           <tr><th scope="row" data-i18n="t_bonus100">100% Bonus</th><td class="hi" data-i18n="t_el">Eligible</td><td class="hi" data-i18n="t_el">Eligible</td><td class="hi" data-i18n="t_el">Eligible</td></tr>
           <tr><th scope="row" data-i18n="t_lot">Lot size (FX, metals)</th><td>0.01 – 30</td><td>0.01 – 30</td><td>0.01 – 30</td></tr>
           <tr><th scope="row" data-i18n="t_so">Stop-out / Margin call</th><td>20% / 150%</td><td>20% / 150%</td><td>20% / 150%</td></tr>
+          <tr><th scope="row" data-i18n="t_exec">Execution type</th><td data-i18n="t_execv">Market / Limit</td><td data-i18n="t_execv">Market / Limit</td><td data-i18n="t_execv">Market / Limit</td></tr>
+          <tr><th scope="row" data-i18n="t_maxo">Max. number of orders</th><td>50</td><td>50</td><td>50</td></tr>
           <tr><th scope="row" data-i18n="t_plat">Platform</th><td>MT5</td><td>MT5</td><td>MT5</td></tr>
         </tbody>
       </table></div>
@@ -1093,7 +1097,8 @@ body{font-size:15.5px}
       <details><summary data-i18n="fq3q">What are the margin call and stop-out levels?</summary><p data-i18n="fq3a">Margin call at 150% margin level, stop-out at 20%.</p></details>
       <details><summary data-i18n="fq6q">I already have an account. Do the new conditions apply?</summary><p data-i18n="fq6a">Your account moves to the new conditions once all its open positions are closed. To get them right away, open a new Standard or ECN account.</p></details>
       <details><summary data-i18n="fq4q">Which account should I start with?</summary><p data-i18n="fq4a">Cent to learn or test an EA with small capital, Standard for no-commission gold and FX trading, ECN for the tightest spreads and high volume.</p></details>
-      <details><summary data-i18n="fq5q">Are the accounts swap-free?</summary><p data-i18n="fq5a">Yes. Cent, Standard and ECN accounts are swap-free by default, with no minimum deposit and no request needed. Stock CFDs are excluded, and some symbols held over 5 days may be charged swap.</p></details>
+      <details><summary data-i18n="fq5q">Are the accounts swap-free?</summary><p data-i18n="fq5a">Yes. Cent, Standard and ECN accounts are swap-free by default, with no minimum deposit and no request needed; a fully verified (KYC) profile is required. Stock CFDs are excluded, and holding USDCAD, JPY crosses, gold, silver, oil, minor or exotic pairs over 5 calendar days counts as abuse.</p></details>
+      <details><summary data-i18n="fq7q">Which accounts get the deposit bonus?</summary><p data-i18n="fq7a">Standard and ECN accounts can take the 20% Bonus (up to $2,000). ECN, Standard and Cent accounts can take the 100% Bonus (up to $5,000). Both need a deposit above $100, a fully verified account and leverage at or below 1:1000, and work as margin only for 3 months.</p></details>
     </div>
   </div>
 </section>
@@ -1524,6 +1529,16 @@ body{font-size:15.5px}
   dlg.addEventListener('click',function(e){ if(e.target===dlg) dlg.close(); });
 
   var MS={
+    fq7a:"គណនី Standard និង ECN អាចទទួលប្រាក់រង្វាន់ 20% (រហូតដល់ $2,000)។ គណនី ECN, Standard និង Cent អាចទទួលប្រាក់រង្វាន់ 100% (រហូតដល់ $5,000)។ ទាំងពីរតម្រូវឱ្យដាក់ប្រាក់លើស $100 គណនីបានផ្ទៀងផ្ទាត់ពេញលេញ និង Leverage មិនលើស 1:1000 ហើយប្រើបានតែជា Margin រយៈពេល 3 ខែ។",
+    fq7q:"តើគណនីណាខ្លះទទួលបានប្រាក់រង្វាន់ដាក់ប្រាក់?",
+    t_maxo:"ចំនួន Order អតិបរមា",
+    t_execv:"Market / Limit",
+    t_exec:"ប្រភេទការប្រតិបត្តិ",
+    t_no:"ទេ",
+    t_news:"កាត់ Leverage ពេលចេញព័ត៌មាន",
+    t_cfdlev:"Leverage CFD (មាស 1:500 និងផ្សេងៗ)",
+    t_fxlevv:"អតិថិជនជ្រើសរើស រហូតដល់ 1:1000",
+    t_fxlev:"Leverage Forex",
     ib_bn:"បរិមាណជួញដូរដែលប្រើប្រាក់រង្វាន់ដាក់ប្រាក់ (ប្រាក់រង្វាន់ 20% និង 100%) មិនមានសិទ្ធិទទួលកម្រៃជើងសារ IB ទេ។",
     cp_c6b:"មើលលក្ខខណ្ឌ",
     cp_c5b:"គណនីបានផ្ទៀងផ្ទាត់",
@@ -1728,7 +1743,7 @@ body{font-size:15.5px}
     fq4q:"តើខ្ញុំគួរចាប់ផ្តើមជាមួយគណនីណា?",
     fq4a:"Cent សម្រាប់រៀន ឬសាកល្បង EA ជាមួយដើមទុនតិច Standard សម្រាប់ជួញដូរមាស និង FX ដោយគ្មានកម្រៃជើងសារ ECN សម្រាប់ Spread តឹងបំផុត និងបរិមាណខ្ពស់។",
     fq5q:"តើគណនីគ្មាន Swap មែនទេ?",
-    fq5a:"បាទ/ចាស។ គណនី Cent, Standard និង ECN គ្មាន Swap តាមលំនាំដើម មិនតម្រូវប្រាក់ដាក់អប្បបរមា ហើយមិនចាំបាច់ស្នើសុំ។ លើកលែង CFD ភាគហ៊ុន ហើយនិមិត្តសញ្ញាមួយចំនួនដែលកាន់លើសពី 5 ថ្ងៃអាចត្រូវគិត Swap។",
+    fq5a:"បាទ/ចាស។ គណនី Cent, Standard និង ECN គ្មាន Swap តាមលំនាំដើម មិនតម្រូវប្រាក់ដាក់អប្បបរមា និងមិនចាំបាច់ស្នើសុំ; តម្រូវឱ្យមានប្រវត្តិរូបបានផ្ទៀងផ្ទាត់ពេញលេញ (KYC)។ លើកលែង CFD ភាគហ៊ុន ហើយការកាន់ USDCAD, គូ JPY, មាស, ប្រាក់, ប្រេង, គូ Minor ឬ Exotic លើសពី 5 ថ្ងៃប្រតិទិន ត្រូវចាត់ទុកជាការរំលោភ។",
     pr_h1:"រង្វាន់សម្រាប់អ្នកជួញដូរកម្ពុជា",
     pr_lead:"ការផ្តល់ជូនមួយដែលរចនាសម្រាប់តែកម្ពុជា បូកនឹងប្រូម៉ូសិនសកលបួនរបស់ WeGolden។",
     sn_my:"សម្រាប់តែកម្ពុជា",
