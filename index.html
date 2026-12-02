@@ -990,7 +990,7 @@ body{font-size:15.5px}
           <tr><th scope="row" data-i18n="t_news">Leverage cut during news</th><td class="hi" data-i18n="t_no">No</td><td class="hi" data-i18n="t_no">No</td><td class="hi" data-i18n="t_no">No</td></tr>
           <tr><th scope="row" data-i18n="t_swap">Overnight swap</th><td class="hi" data-i18n="t_sf">Swap-free</td><td class="hi" data-i18n="t_sf">Swap-free</td><td class="hi" data-i18n="t_sf">Swap-free</td></tr>
           <tr><th scope="row" data-i18n="t_bonus">20% Bonus</th><td data-i18n="t_noel">Not available</td><td data-i18n="t_el">Eligible</td><td data-i18n="t_el">Eligible</td></tr>
-          <tr><th scope="row" data-i18n="t_bonus100">100% Bonus</th><td class="hi" data-i18n="t_el">Eligible</td><td class="hi" data-i18n="t_el">Eligible</td><td class="hi" data-i18n="t_el">Eligible</td></tr>
+          <tr><th scope="row" data-i18n="t_bonus100">100% Bonus</th><td data-i18n="t_noel">Not available</td><td class="hi" data-i18n="t_el">Eligible</td><td class="hi" data-i18n="t_el">Eligible</td></tr>
           <tr><th scope="row" data-i18n="t_lot">Lot size (FX, metals)</th><td>0.01 – 30</td><td>0.01 – 30</td><td>0.01 – 30</td></tr>
           <tr><th scope="row" data-i18n="t_so">Stop-out / Margin call</th><td>20% / 150%</td><td>20% / 150%</td><td data-i18n="t_so_ecn">Stop-out 20%</td></tr>
           <tr><th scope="row" data-i18n="t_exec">Execution type</th><td data-i18n="t_execv">Market / Limit</td><td data-i18n="t_execv">Market / Limit</td><td data-i18n="t_execv">Market / Limit</td></tr>
@@ -1098,7 +1098,7 @@ body{font-size:15.5px}
       <details><summary data-i18n="fq6q">I already have an account. Do the new conditions apply?</summary><p data-i18n="fq6a">Your account moves to the new conditions once all its open positions are closed. To get them right away, open a new Standard or ECN account.</p></details>
       <details><summary data-i18n="fq4q">Which account should I start with?</summary><p data-i18n="fq4a">Cent to learn or test an EA with small capital, Standard for no-commission gold and FX trading, ECN for the tightest spreads and high volume.</p></details>
       <details><summary data-i18n="fq5q">Are the accounts swap-free?</summary><p data-i18n="fq5a">Yes. Cent, Standard and ECN accounts are swap-free by default, with no minimum deposit and no request needed; a fully verified (KYC) profile is required. Stock CFDs are excluded, and holding USDCAD, JPY crosses, gold, silver, oil, minor or exotic pairs over 5 calendar days counts as abuse.</p></details>
-      <details><summary data-i18n="fq7q">Which accounts get the deposit bonus?</summary><p data-i18n="fq7a">Standard and ECN accounts can take the 20% Bonus (up to $2,000). ECN, Standard and Cent accounts can take the 100% Bonus (up to $5,000). Both need a deposit above $100, a fully verified account and leverage at or below 1:1000, and work as margin only for 3 months.</p></details>
+      <details><summary data-i18n="fq7q">Which accounts get the deposit bonus?</summary><p data-i18n="fq7a">Only Standard and ECN accounts: the 20% Bonus (up to $2,000) or the 100% Bonus (up to $5,000). Cent accounts are not eligible. Both need a deposit above $100, a fully verified account and leverage at or below 1:1000, and work as margin only for 3 months.</p></details>
     </div>
   </div>
 </section>
@@ -1183,7 +1183,7 @@ body{font-size:15.5px}
           <div class="top"><h3>100% Bonus</h3><span class="chip" data-i18n="b100_chip">New promotion</span></div>
           <div class="bignum"><b>100%</b><span data-i18n="b100_s">bonus, up to $5,000 per client</span></div>
           <ul>
-            <li><span data-i18n="b100_1">Deposit above $100 into an MT5 ECN or Fixed Spread account (Standard or Cent); not for Master or Copier accounts</span></li>
+            <li><span data-i18n="b100_1">Deposit above $100 into an MT5 ECN or Standard (Fixed Spread) account; not for Cent, Master or Copier accounts</span></li>
             <li><span data-i18n="b100_2">Fully verified account and leverage at or below 1:1000</span></li>
             <li><span data-i18n="b100_3">Non-tradable: the bonus adds margin only and is valid for 3 months</span></li>
             <li><span data-i18n="b100_4">Moves to your balance after 80 trades and volume of at least 40% of the bonus (e.g. $5,000 bonus → 2,000 lots)</span></li>
@@ -1234,7 +1234,7 @@ body{font-size:15.5px}
           <tbody>
             <tr><th scope="row">GoldFlash</th><td>$1,000</td><td class="hi" data-i18n="cp_g3">$300 per $1,000</td><td data-i18n="cp_g4">18 lots XAUUSD (Standard) / 30 lots (ECN) in 30 days</td><td data-i18n="cp_auto">Automatic</td><td data-i18n="cp_2026">Until 31 Dec 2026</td></tr>
             <tr><th scope="row">20% Bonus</th><td>$100</td><td class="hi" data-i18n="cp_b3">20%, max $2,000</td><td data-i18n="cp_b4">Standard or ECN; 80 trades + volume ≥ 40% of bonus</td><td data-i18n="cp_sup">Support, within 48 h</td><td data-i18n="cp_2026">Until 31 Dec 2026</td></tr>
-            <tr><th scope="row">100% Bonus</th><td>$100</td><td class="hi" data-i18n="cp_c3b">100%, max $5,000</td><td data-i18n="cp_c4b">ECN, Standard or Cent; 80 trades + volume ≥ 40% of bonus</td><td data-i18n="cp_c5b">Verified account</td><td data-i18n="cp_c6b">See T&amp;C</td></tr>
+            <tr><th scope="row">100% Bonus</th><td>$100</td><td class="hi" data-i18n="cp_c3b">100%, max $5,000</td><td data-i18n="cp_c4b">ECN or Standard only; 80 trades + volume ≥ 40% of bonus</td><td data-i18n="cp_c5b">Verified account</td><td data-i18n="cp_c6b">See T&amp;C</td></tr>
             <tr><th scope="row">Free Swap</th><td data-i18n="t_nomin">None</td><td class="hi" data-i18n="cp_f3">$0 overnight swap</td><td data-i18n="cp_f4">Cent, Standard or ECN; stock CFDs excluded; 5-day holding limit on some symbols</td><td data-i18n="cp_def">On by default</td><td data-i18n="cp_on">Ongoing</td></tr>
           </tbody>
         </table></div>
@@ -1244,7 +1244,7 @@ body{font-size:15.5px}
           <div class="info"><h4 data-i18n="gk1h">What counts as a qualifying trade</h4><ul><li data-i18n="gk1a">Opened after your deposit or bonus credit</li><li data-i18n="gk1b">GoldFlash: held 180+ seconds and ±3 pips or more</li><li data-i18n="gk1c">20% and 100% Bonus: held 120+ seconds and 3+ pips</li></ul></div>
           <div class="info"><h4 data-i18n="gk2h">What does not count</h4><ul><li data-i18n="gk2a">Copy-trading positions</li><li data-i18n="gk2b">Hedged positions (only one side counts)</li><li data-i18n="gk2c">Cancelled or deleted pending orders</li><li data-i18n="gk2d">Arbitrage, split trades or other bonus abuse</li></ul></div>
           <div class="info"><h4 data-i18n="gk3h">One offer at a time</h4><p data-i18n="gk3">Accounts with an active bonus cannot join GoldFlash. Use separate accounts if you want different promotions.</p></div>
-          <div class="info"><h4 data-i18n="gk4h">Bonus and account type</h4><p data-i18n="gk4">20% Bonus: Standard and ECN. 100% Bonus: ECN, Standard and Cent. Neither applies to Master or Copier accounts. Free Swap is on for all three.</p></div>
+          <div class="info"><h4 data-i18n="gk4h">Bonus and account type</h4><p data-i18n="gk4">The 20% and 100% Bonus work on Standard and ECN accounts only, not on Cent, Master or Copier accounts. Free Swap is on for all three.</p></div>
         </div>
       </div>
       
@@ -1530,7 +1530,7 @@ body{font-size:15.5px}
 
   var MS={
     t_so_ecn:"Stop-out 20%",
-    fq7a:"គណនី Standard និង ECN អាចទទួលប្រាក់រង្វាន់ 20% (រហូតដល់ $2,000)។ គណនី ECN, Standard និង Cent អាចទទួលប្រាក់រង្វាន់ 100% (រហូតដល់ $5,000)។ ទាំងពីរតម្រូវឱ្យដាក់ប្រាក់លើស $100 គណនីបានផ្ទៀងផ្ទាត់ពេញលេញ និង Leverage មិនលើស 1:1000 ហើយប្រើបានតែជា Margin រយៈពេល 3 ខែ។",
+    fq7a:"តែគណនី Standard និង ECN ប៉ុណ្ណោះ៖ ប្រាក់រង្វាន់ 20% (រហូតដល់ $2,000) ឬប្រាក់រង្វាន់ 100% (រហូតដល់ $5,000)។ គណនី Cent មិនមានសិទ្ធិទេ។ ទាំងពីរតម្រូវឱ្យដាក់ប្រាក់លើស $100 គណនីបានផ្ទៀងផ្ទាត់ពេញលេញ និង Leverage មិនលើស 1:1000 ហើយប្រើបានតែជា Margin រយៈពេល 3 ខែ។",
     fq7q:"តើគណនីណាខ្លះទទួលបានប្រាក់រង្វាន់ដាក់ប្រាក់?",
     t_maxo:"ចំនួន Order អតិបរមា",
     t_execv:"Market / Limit",
@@ -1543,13 +1543,13 @@ body{font-size:15.5px}
     ib_bn:"បរិមាណជួញដូរដែលប្រើប្រាក់រង្វាន់ដាក់ប្រាក់ (ប្រាក់រង្វាន់ 20% និង 100%) មិនមានសិទ្ធិទទួលកម្រៃជើងសារ IB ទេ។",
     cp_c6b:"មើលលក្ខខណ្ឌ",
     cp_c5b:"គណនីបានផ្ទៀងផ្ទាត់",
-    cp_c4b:"ECN, Standard ឬ Cent; ជួញដូរ 80 ដង + បរិមាណ ≥ 40% នៃប្រាក់រង្វាន់",
+    cp_c4b:"តែ ECN ឬ Standard; ជួញដូរ 80 ដង + បរិមាណ ≥ 40% នៃប្រាក់រង្វាន់",
     cp_c3b:"100% អតិបរមា $5,000",
     b100_f:"Stop Out, សមតុល្យអវិជ្ជមាន, ការជួញដូររំលោភ ឬ Bonus hunting នឹងដកប្រាក់រង្វាន់វិញ។ ការដកប្រាក់ផ្ទាល់ខ្លួនកាត់បន្ថយ ឬដកវាវិញ។",
     b100_4:"ផ្ទេរទៅសមតុល្យបន្ទាប់ពីជួញដូរ 80 ដង និងបរិមាណយ៉ាងតិច 40% នៃប្រាក់រង្វាន់ (ឧ. ប្រាក់រង្វាន់ $5,000 → 2,000 lots)",
     b100_3:"មិនអាចជួញដូរបាន៖ ប្រាក់រង្វាន់បន្ថែមតែ Margin និងមានសុពលភាព 3 ខែ",
     b100_2:"គណនីបានផ្ទៀងផ្ទាត់ពេញលេញ និង Leverage មិនលើស 1:1000",
-    b100_1:"ដាក់ប្រាក់លើស $100 ទៅគណនី MT5 ECN ឬ Fixed Spread (Standard ឬ Cent); មិនសម្រាប់គណនី Master ឬ Copier",
+    b100_1:"ដាក់ប្រាក់លើស $100 ទៅគណនី MT5 ECN ឬ Standard (Fixed Spread); មិនសម្រាប់គណនី Cent, Master ឬ Copier",
     b100_s:"ប្រាក់រង្វាន់ រហូតដល់ $5,000 ក្នុងមួយអតិថិជន",
     b100_chip:"ប្រូម៉ូសិនថ្មី",
     b100_stamp:"ថ្មី",
@@ -1819,7 +1819,7 @@ body{font-size:15.5px}
     gk3h:"ការផ្តល់ជូនម្តងមួយ",
     gk3:"គណនីដែលមានប្រាក់រង្វាន់សកម្មមិនអាចចូលរួម GoldFlash បានទេ។ សូមប្រើគណនីដាច់ដោយឡែក ប្រសិនបើចង់ចូលរួមប្រូម៉ូសិនផ្សេងៗ។",
     gk4h:"ប្រាក់រង្វាន់ និងប្រភេទគណនី",
-    gk4:"ប្រាក់រង្វាន់ 20%៖ Standard និង ECN។ ប្រាក់រង្វាន់ 100%៖ ECN, Standard និង Cent។ មិនអនុវត្តចំពោះគណនី Master ឬ Copier។ Free Swap បើកសម្រាប់គណនីទាំងបី។",
+    gk4:"ប្រាក់រង្វាន់ 20% និង 100% អនុវត្តតែលើគណនី Standard និង ECN មិនមែន Cent, Master ឬ Copier។ Free Swap បើកសម្រាប់គណនីទាំងបី។",
     h_lic:"ជួញដូរដោយទំនុកចិត្ត",
     li_lead:"អង្គភាពមានអាជ្ញាប័ណ្ណ និងចុះបញ្ជីចំនួនបួន និងវេទិកាជួញដូរមាសល្អបំផុតនៅអាស៊ីឆ្នាំ 2026។",
     sn_lic:"អាជ្ញាប័ណ្ណ",
