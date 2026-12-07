@@ -32,15 +32,17 @@
 .spec .sphl dd{color:#221164}
 .fsbar{margin-top:8px}
 
-.hdnext{display:flex; align-items:center; justify-content:space-between; gap:24px; padding:26px 28px; border-radius:24px; color:#fff; background:radial-gradient(120% 140% at 100% 0%,#3A2596 0%,#221164 55%,#160A45 100%)}
-.hdnext .hk{font:800 12px var(--f-head); letter-spacing:.14em; text-transform:uppercase; color:#FEE581}
-.hdnext h2{margin:8px 0 8px; color:#fff}
-.hdnext p{margin:0; color:#E9E3FF; max-width:60ch; line-height:1.6}
-.hdcal{flex:none; width:104px; height:112px; border-radius:18px; background:linear-gradient(180deg,#FFF6CF,#F7D25E); color:#221164; display:flex; flex-direction:column; align-items:center; justify-content:center; box-shadow:0 14px 30px rgba(0,0,0,.25)}
-.hdcal b{font:900 48px/1 var(--f-head)}
-.hdcal span{font:800 14px var(--f-head); letter-spacing:.14em}
-@media (max-width:640px){.hdnext{flex-direction:column; align-items:flex-start}}
-:root:lang(km) .hdnext .hk{letter-spacing:0; text-transform:none}
+
+.notice{display:flex;gap:12px;align-items:flex-start;padding:14px 18px;border-radius:14px;background:#F1EEFB;border:1px solid #D5CEEE;color:#221164;font-size:14px;margin-bottom:18px}
+.notice svg{flex-shrink:0;margin-top:2px}
+.hol-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.hol{min-width:640px;width:100%;border-collapse:collapse}
+.hol th,.hol td{padding:13px 16px;border-bottom:1px solid var(--line);text-align:left;font-size:14px;white-space:nowrap}
+.hol tbody tr:last-child td{border-bottom:0}
+.hol thead th{background:#FFF8E6;font:700 11.5px var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:#7A6A4A}
+.hol td.d{font-weight:700}
+.hol .st{font:700 11px var(--f-body);letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:99px;background:#FFF1C2;color:#8C6A12}
+:root:lang(km) .hol thead th,:root:lang(km) .hol .st{letter-spacing:0;text-transform:none}
 </style></head><body>
 <title>Love WeGolden Cambodia</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -1435,30 +1437,25 @@ body{font-size:15.5px}
 <div class="view" data-view="holidays" hidden>
 <section class="phero">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="hd_eb">Holidays</span>
-    <h1 data-i18n="hd_h">Holiday trading schedule</h1>
-    <p class="lead" data-i18n="hd_lead">Planned market holidays and changes to trading hours on WeGolden MT5. Times follow MT5 server time; the official WeGolden notice prevails.</p>
+    <span class="eyebrow" data-i18n="hd_eb">Holiday trading schedule</span>
+    <h1 data-i18n="hd_h">Planned market holidays</h1>
+    <p class="lead" data-i18n="hd_lead">Plan your trades around market closures and shorter trading hours on WeGolden MT5.</p>
   </div>
 </section>
 <section class="sec">
   <div class="wrap">
-    <div class="hdnext">
-      <div>
-        <span class="hk" data-i18n="hd_nk">Planned market holiday</span>
-        <h2 data-i18n="hd_nh">Christmas &amp; New Year 2026/27</h2>
-        <p data-i18n="hd_np">Trading hours for gold, forex, indices and energies may change around 24–25 December and 31 December – 1 January. Exact hours will be posted here once WeGolden publishes the notice.</p>
-      </div>
-      <div class="hdcal"><b>25</b><span data-i18n="hd_dec">DEC</span></div>
+    <div class="notice"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span data-i18n="hd_n">This is a provisional schedule. Exact dates and trading hours will be updated closer to each holiday.</span></div>
+    <div class="hol-wrap">
+      <table class="hol">
+        <thead><tr><th data-i18n="hd_c1">Date</th><th data-i18n="hd_c2">Holiday</th><th data-i18n="hd_c3">Markets affected</th><th data-i18n="hd_c4">Trading hours</th><th data-i18n="hd_c5">Status</th></tr></thead>
+        <tbody>
+          <tr><td class="d" data-i18n="hd_d1">Thu 24 Dec 2026</td><td data-i18n="hd_h1">Christmas Eve</td><td data-i18n="hd_tba">To be announced</td><td data-i18n="hd_tba">To be announced</td><td><span class="st" data-i18n="hd_prov">Provisional</span></td></tr>
+          <tr><td class="d" data-i18n="hd_d2">Fri 25 Dec 2026</td><td data-i18n="hd_h2">Christmas Day</td><td data-i18n="hd_tba">To be announced</td><td data-i18n="hd_tba">To be announced</td><td><span class="st" data-i18n="hd_prov">Provisional</span></td></tr>
+          <tr><td class="d" data-i18n="hd_d3">Thu 31 Dec 2026</td><td data-i18n="hd_h3">New Year's Eve</td><td data-i18n="hd_tba">To be announced</td><td data-i18n="hd_tba">To be announced</td><td><span class="st" data-i18n="hd_prov">Provisional</span></td></tr>
+          <tr><td class="d" data-i18n="hd_d4">Fri 1 Jan 2027</td><td data-i18n="hd_h4">New Year's Day</td><td data-i18n="hd_tba">To be announced</td><td data-i18n="hd_tba">To be announced</td><td><span class="st" data-i18n="hd_prov">Provisional</span></td></tr>
+        </tbody>
+      </table>
     </div>
-    <div class="tbl-wrap"><table>
-      <thead><tr><th scope="col" data-i18n="hd_c1">Date</th><th scope="col" data-i18n="hd_c2">Holiday</th><th scope="col" data-i18n="hd_c3">Markets affected</th><th scope="col" data-i18n="hd_c4">Trading hours (MT5 server time)</th></tr></thead>
-      <tbody>
-          <tr><th scope="row" data-i18n="hd_d1">Thu 24 Dec 2026</th><td data-i18n="hd_h1">Christmas Eve</td><td data-i18n="hd_tba">To be announced</td><td data-i18n="hd_tba">To be announced</td></tr>
-          <tr><th scope="row" data-i18n="hd_d2">Fri 25 Dec 2026</th><td data-i18n="hd_h2">Christmas Day</td><td data-i18n="hd_tba">To be announced</td><td data-i18n="hd_tba">To be announced</td></tr>
-          <tr><th scope="row" data-i18n="hd_d3">Thu 31 Dec 2026</th><td data-i18n="hd_h3">New Year's Eve</td><td data-i18n="hd_tba">To be announced</td><td data-i18n="hd_tba">To be announced</td></tr>
-          <tr><th scope="row" data-i18n="hd_d4">Fri 1 Jan 2027</th><td data-i18n="hd_h4">New Year's Day</td><td data-i18n="hd_tba">To be announced</td><td data-i18n="hd_tba">To be announced</td></tr>
-      </tbody>
-    </table></div>
     <p class="tbl-note" data-i18n="hd_note">Holiday hours can differ by symbol. Check the symbol specification in MT5 or ask the WeGolden Cambodia team before holding positions over a holiday.</p>
     <p class="tbl-note"><span data-i18n="hd_q">Questions?</span> <a href="mailto:support.cambodia@wegolden.com">support.cambodia@wegolden.com</a></p>
   </div>
@@ -1590,10 +1587,13 @@ body{font-size:15.5px}
   dlg.addEventListener('click',function(e){ if(e.target===dlg) dlg.close(); });
 
   var MS={
+    hd_prov:"បណ្តោះអាសន្ន",
+    hd_c5:"ស្ថានភាព",
+    hd_n:"នេះជាកាលវិភាគបណ្តោះអាសន្ន។ កាលបរិច្ឆេទ និងម៉ោងជួញដូរពិតប្រាកដ នឹងត្រូវធ្វើបច្ចុប្បន្នភាព នៅពេលជិតដល់ថ្ងៃឈប់សម្រាកនីមួយៗ។",
     nav_hol:"ថ្ងៃឈប់សម្រាក",
-    hd_eb:"ថ្ងៃឈប់សម្រាក",
-    hd_h:"កាលវិភាគជួញដូរថ្ងៃឈប់សម្រាក",
-    hd_lead:"ថ្ងៃឈប់សម្រាកទីផ្សារដែលបានគ្រោងទុក និងការផ្លាស់ប្តូរម៉ោងជួញដូរលើ WeGolden MT5។ ម៉ោងតាមម៉ោង Server MT5; សេចក្តីជូនដំណឹងផ្លូវការរបស់ WeGolden ជាគោល។",
+    hd_eb:"កាលវិភាគជួញដូរថ្ងៃឈប់សម្រាក",
+    hd_h:"ថ្ងៃឈប់សម្រាកទីផ្សារដែលបានគ្រោងទុក",
+    hd_lead:"រៀបចំការជួញដូររបស់អ្នក ឱ្យស្របនឹងការបិទទីផ្សារ និងម៉ោងជួញដូរខ្លីលើ WeGolden MT5។",
     hd_nk:"ថ្ងៃឈប់សម្រាកទីផ្សារដែលបានគ្រោងទុក",
     hd_nh:"បុណ្យណូអែល និងឆ្នាំថ្មី 2026/27",
     hd_np:"ម៉ោងជួញដូរមាស Forex សន្ទស្សន៍ និងថាមពល អាចផ្លាស់ប្តូរនៅថ្ងៃទី 24–25 ធ្នូ និង 31 ធ្នូ – 1 មករា។ ម៉ោងពិតប្រាកដនឹងបង្ហាញនៅទីនេះ នៅពេល WeGolden ចេញសេចក្តីជូនដំណឹង។",
@@ -1601,7 +1601,7 @@ body{font-size:15.5px}
     hd_c1:"កាលបរិច្ឆេទ",
     hd_c2:"ថ្ងៃឈប់សម្រាក",
     hd_c3:"ទីផ្សារដែលរងផលប៉ះពាល់",
-    hd_c4:"ម៉ោងជួញដូរ (ម៉ោង Server MT5)",
+    hd_c4:"ម៉ោងជួញដូរ",
     hd_d1:"ព្រហស្បតិ៍ 24 ធ្នូ 2026",
     hd_d2:"សុក្រ 25 ធ្នូ 2026",
     hd_d3:"ព្រហស្បតិ៍ 31 ធ្នូ 2026",
