@@ -47,6 +47,31 @@
 a.soc{text-decoration:none}
 a.soc.on:hover{border-color:var(--gold-text); background:#FFF6DA}
 .soc.off{opacity:.5}
+
+.hdsum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}
+@media (max-width:900px){.hdsum{grid-template-columns:1fr 1fr}}
+.hs{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border-radius:16px;background:#FFF8E6;border:1px solid #F0DFB4}
+.hs.off{background:#221164;border-color:#221164;color:#E9E3FF}
+.hs .hsd{font:800 12px var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:#8C6A12}
+.hs.off .hsd{color:#FEE581}
+.hs b{font:800 19px var(--f-head);color:#221164}
+.hs.off b{color:#fff}
+.hs > span:last-child{font-size:13.5px;line-height:1.5}
+.hmx{min-width:900px}
+.hmx th,.hmx td{padding:12px 10px}
+.hmx th[scope=row]{font-weight:700;color:#221164;position:sticky;left:0;background:#fff;z-index:1}
+.hmx thead th:first-child{position:sticky;left:0;z-index:2}
+.hmx td{font-size:13px}
+.hmx td b{font-weight:800}
+.hmx tr.grp th,.hmx tr.grp td{border-top:2px solid #F0DFB4}
+td.hn{color:#B5A88A}
+td.he{background:#FFF3CF;color:#7A5300}
+td.hl2{background:#E8F0FF;color:#1A3E9C}
+td.ho{background:#FBE3E6;color:#A3122A;font-weight:700}
+.hleg{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.hleg > span{font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:99px}
+.hleg .he{background:#FFF3CF;color:#7A5300}.hleg .hl2{background:#E8F0FF;color:#1A3E9C}.hleg .ho{background:#FBE3E6;color:#A3122A}.hleg .hn{background:#F4F1EA;color:#8A7F66}
+:root:lang(km) .hs .hsd{letter-spacing:0;text-transform:none}
 </style></head><body>
 <title>Love WeGolden Cambodia</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -1443,24 +1468,43 @@ body{font-size:15.5px}
   <div class="wrap">
     <span class="eyebrow" data-i18n="hd_eb">Holiday trading schedule</span>
     <h1 data-i18n="hd_h">Planned market holidays</h1>
-    <p class="lead" data-i18n="hd_lead">Plan your trades around market closures and shorter trading hours on WeGolden MT5.</p>
+    <p class="lead" data-i18n="hd_lead2">Christmas and New Year trading hours on WeGolden MT5, December 2026 – January 2027.</p>
   </div>
 </section>
 <section class="sec">
   <div class="wrap">
-    <div class="notice"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span data-i18n="hd_n">This is a provisional schedule. Exact dates and trading hours will be updated closer to each holiday.</span></div>
+    <div class="hdsum">
+      <div class="hs"><span class="hsd" data-i18n="hdd1">Thu 24 Dec</span><b data-i18n="hs1b">Early close</b><span data-i18n="hs1p">Gold &amp; silver and WTI close at 20:45, US indices at 20:15, Brent at 21:00. Forex trades normally.</span></div>
+      <div class="hs off"><span class="hsd" data-i18n="hdd2">Fri 25 Dec</span><b data-i18n="hs2b">Markets closed</b><span data-i18n="hs2p">Christmas Day: no pricing on forex, metals, oil, indices or US shares.</span></div>
+      <div class="hs"><span class="hsd" data-i18n="hdd6">Thu 31 Dec</span><b data-i18n="hs3b">Mostly normal</b><span data-i18n="hs3p">Gold, forex, WTI and US markets trade normally; Brent closes at 22:00 and several European and Asian indices close early or stay closed.</span></div>
+      <div class="hs off"><span class="hsd" data-i18n="hdd7">Fri 1 Jan</span><b data-i18n="hs2b">Markets closed</b><span data-i18n="hs4p">New Year's Day: no pricing on all symbols.</span></div>
+    </div>
+    <div class="notice"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span data-i18n="hd_n2">All times are MT5 server time (GMT+2). Cambodia time is 5 hours later, e.g. 20:45 server time = 01:45 the next morning in Phnom Penh. Days not listed follow normal hours.</span></div>
     <div class="hol-wrap">
-      <table class="hol">
-        <thead><tr><th data-i18n="hd_c1">Date</th><th data-i18n="hd_c2">Holiday</th><th data-i18n="hd_c3">Markets affected</th><th data-i18n="hd_c4">Trading hours</th><th data-i18n="hd_c5">Status</th></tr></thead>
+      <table class="hol hmx">
+        <thead><tr><th scope="col" data-i18n="hd_sym">Symbol</th><th scope="col" data-i18n="hdd0">Wed 23 Dec</th><th scope="col" data-i18n="hdd1">Thu 24 Dec</th><th scope="col" data-i18n="hdd2">Fri 25 Dec</th><th scope="col" data-i18n="hdd3">Mon 28 Dec</th><th scope="col" data-i18n="hdd4">Tue 29 Dec</th><th scope="col" data-i18n="hdd5">Wed 30 Dec</th><th scope="col" data-i18n="hdd6">Thu 31 Dec</th><th scope="col" data-i18n="hdd7">Fri 1 Jan</th></tr></thead>
         <tbody>
-          <tr><td class="d" data-i18n="hd_d1">Thu 24 Dec 2026</td><td data-i18n="hd_h1">Christmas Eve</td><td data-i18n="hd_tba">To be announced</td><td data-i18n="hd_tba">To be announced</td><td><span class="st" data-i18n="hd_prov">Provisional</span></td></tr>
-          <tr><td class="d" data-i18n="hd_d2">Fri 25 Dec 2026</td><td data-i18n="hd_h2">Christmas Day</td><td data-i18n="hd_tba">To be announced</td><td data-i18n="hd_tba">To be announced</td><td><span class="st" data-i18n="hd_prov">Provisional</span></td></tr>
-          <tr><td class="d" data-i18n="hd_d3">Thu 31 Dec 2026</td><td data-i18n="hd_h3">New Year's Eve</td><td data-i18n="hd_tba">To be announced</td><td data-i18n="hd_tba">To be announced</td><td><span class="st" data-i18n="hd_prov">Provisional</span></td></tr>
-          <tr><td class="d" data-i18n="hd_d4">Fri 1 Jan 2027</td><td data-i18n="hd_h4">New Year's Day</td><td data-i18n="hd_tba">To be announced</td><td data-i18n="hd_tba">To be announced</td><td><span class="st" data-i18n="hd_prov">Provisional</span></td></tr>
+          <tr><th scope="row" data-i18n="hds_pm">Gold &amp; silver</th><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>20:45</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr><th scope="row" data-i18n="hds_fx">Forex</th><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr><th scope="row" data-i18n="hds_wti">Oil WTI</th><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>20:45</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr><th scope="row" data-i18n="hds_brn">Oil Brent</th><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>21:00</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>22:00</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr><th scope="row" data-i18n="hds_us">US shares</th><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>20:00</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr class="grp"><th scope="row">ASX200</th><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>05:30</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>05:30</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr><th scope="row">DJI30</th><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>20:15</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr><th scope="row">IBEX35</th><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>15:00</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>15:00</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr><th scope="row">ESTOXX50</th><td class="he"><span data-i18n="hd_ec">Early close</span> <b>23:00</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hl2"><span data-i18n="hd_lo">Late open</span> <b>02:15</b></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>23:00</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr><th scope="row">CAC40</th><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>15:00</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hl2"><span data-i18n="hd_lo">Late open</span> <b>09:00</b></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>15:00</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr><th scope="row">DAX40</th><td class="he"><span data-i18n="hd_ec">Early close</span> <b>23:00</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hl2"><span data-i18n="hd_lo">Late open</span> <b>02:15</b></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>23:00</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr><th scope="row">HSI50</th><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>06:30</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hl2"><span data-i18n="hd_lo">Late open</span> <b>03:15</b></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>06:30</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr><th scope="row">JP225</th><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>20:15</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr><th scope="row">NQ100</th><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>20:15</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr><th scope="row">SP500</th><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>20:15</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
+          <tr><th scope="row">FTSE100</th><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>14:50</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="ho"><span data-i18n="hd_off">Closed</span></td><td class="hl2"><span data-i18n="hd_lo">Late open</span> <b>03:00</b></td><td class="hn"><span data-i18n="hd_nh2">Normal</span></td><td class="he"><span data-i18n="hd_ec">Early close</span> <b>14:50</b></td><td class="ho"><span data-i18n="hd_off">Closed</span></td></tr>
         </tbody>
       </table>
     </div>
-    <p class="tbl-note" data-i18n="hd_note">Holiday hours can differ by symbol. Check the symbol specification in MT5 or ask the WeGolden Cambodia team before holding positions over a holiday.</p>
+    <div class="hleg"><span class="he"><span data-i18n="hd_ec">Early close</span></span><span class="hl2"><span data-i18n="hd_lo">Late open</span></span><span class="ho"><span data-i18n="hd_off">Closed</span></span><span class="hn"><span data-i18n="hd_nh2">Normal</span></span></div>
+    <p class="tbl-note" data-i18n="hd_note2">Source: WeGolden Holiday Schedule, December 2026. Pending orders stay active but may fill at the reopening price; check margin before holding positions over a closure.</p>
     <p class="tbl-note"><span data-i18n="hd_q">Questions?</span> <a href="mailto:support.cambodia@wegolden.com">support.cambodia@wegolden.com</a></p>
   </div>
 </section>
@@ -1591,6 +1635,34 @@ body{font-size:15.5px}
   dlg.addEventListener('click',function(e){ if(e.target===dlg) dlg.close(); });
 
   var MS={
+    hdd0:"ពុធ 23 ធ្នូ",
+    hdd1:"ព្រហ 24 ធ្នូ",
+    hdd2:"សុក្រ 25 ធ្នូ",
+    hdd3:"ចន្ទ 28 ធ្នូ",
+    hdd4:"អង្គារ 29 ធ្នូ",
+    hdd5:"ពុធ 30 ធ្នូ",
+    hdd6:"ព្រហ 31 ធ្នូ",
+    hdd7:"សុក្រ 1 មករា",
+    hds_pm:"មាស និងប្រាក់",
+    hds_fx:"Forex",
+    hds_wti:"ប្រេង WTI",
+    hds_brn:"ប្រេង Brent",
+    hds_us:"ភាគហ៊ុនអាមេរិក",
+    hd_lead2:"ម៉ោងជួញដូរបុណ្យណូអែល និងឆ្នាំថ្មីលើ WeGolden MT5 ខែធ្នូ 2026 – មករា 2027។",
+    hs1b:"បិទមុនម៉ោង",
+    hs1p:"មាស ប្រាក់ និង WTI បិទម៉ោង 20:45, សន្ទស្សន៍អាមេរិកម៉ោង 20:15, Brent ម៉ោង 21:00។ Forex ជួញដូរធម្មតា។",
+    hs2b:"ទីផ្សារបិទ",
+    hs2p:"បុណ្យណូអែល៖ គ្មានតម្លៃលើ Forex លោហៈ ប្រេង សន្ទស្សន៍ ឬភាគហ៊ុនអាមេរិក។",
+    hs3b:"ភាគច្រើនធម្មតា",
+    hs3p:"មាស Forex WTI និងទីផ្សារអាមេរិកជួញដូរធម្មតា; Brent បិទម៉ោង 22:00 ហើយសន្ទស្សន៍អឺរ៉ុប និងអាស៊ីមួយចំនួនបិទមុនម៉ោង ឬបិទពេញថ្ងៃ។",
+    hs4p:"ថ្ងៃចូលឆ្នាំសកល៖ គ្មានតម្លៃលើនិមិត្តសញ្ញាទាំងអស់។",
+    hd_n2:"ម៉ោងទាំងអស់ជាម៉ោង Server MT5 (GMT+2)។ ម៉ោងកម្ពុជាលឿនជាង 5 ម៉ោង ឧ. 20:45 ម៉ោង Server = 01:45 ព្រឹកបន្ទាប់នៅភ្នំពេញ។ ថ្ងៃដែលមិនមានក្នុងតារាង ជួញដូរតាមម៉ោងធម្មតា។",
+    hd_sym:"និមិត្តសញ្ញា",
+    hd_nh2:"ធម្មតា",
+    hd_off:"បិទ",
+    hd_ec:"បិទមុន",
+    hd_lo:"បើកយឺត",
+    hd_note2:"ប្រភព៖ កាលវិភាគថ្ងៃឈប់សម្រាក WeGolden ខែធ្នូ 2026។ Pending order នៅតែសកម្ម ប៉ុន្តែអាចត្រូវបំពេញតាមតម្លៃពេលបើកវិញ; សូមពិនិត្យ Margin មុនកាន់ការជួញដូរឆ្លងពេលទីផ្សារបិទ។",
     soc_n:"Telegram និង YouTube៖ នឹងមកដល់ឆាប់ៗ",
     hd_prov:"បណ្តោះអាសន្ន",
     hd_c5:"ស្ថានភាព",
