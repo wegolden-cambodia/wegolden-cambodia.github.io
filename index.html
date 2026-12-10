@@ -368,6 +368,12 @@ td{font-variant-numeric:tabular-nums}
 .lic .lcard:hover{transform:translateY(-4px); border-color:var(--gold); box-shadow:0 18px 34px -18px rgba(120,90,0,.45)}
 .lic .view{font:800 13px var(--f-head); color:var(--gold-text); margin-top:4px}
 .lic .note{font-size:13px; color:var(--muted); margin-top:auto; padding-top:6px}
+.docs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.docs a{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink);font:700 14.5px var(--f-body);transition:border-color .2s}
+.docs a:hover{border-color:var(--gold)}
+.docs svg{flex:none;width:20px;height:20px;color:var(--gold)}
+@media(max-width:900px){.docs{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.docs{grid-template-columns:1fr}}
 .lic-more{margin-top:24px; text-align:center}
 .lic-more a{font:800 15px var(--f-head); text-decoration:none; color:var(--ink); border-bottom:2px solid var(--gold); padding-bottom:2px}
 
@@ -1196,7 +1202,7 @@ body{font-size:15.5px}
           <div class="top"><h3>GoldFlash</h3><span class="chip" data-i18n="c_2026">From now – 31 Dec 2026</span></div>
           <div class="bignum"><b>$300</b><span data-i18n="gf_s">cash per $1,000 deposit</span></div>
           <ul>
-            <li><span data-i18n="gf_1">Single deposit of $1,000 or more, any account type</span></li>
+            <li><span data-i18n="gf_1">Single deposit of $1,000 or more into a Fixed Spread or ECN account (not Cent)</span></li>
             <li><span data-i18n="gf_2">Trade 18 lots XAUUSD (Fixed Spread) or 30 lots (ECN) within 30 days</span></li>
             <li><span data-i18n="gf_3">Scales in $1,000 steps: $2,000 → $600 for 36 lots</span></li>
             <li><span data-i18n="gf_4">Paid as real balance: trade it or withdraw it</span></li>
@@ -1323,7 +1329,7 @@ body{font-size:15.5px}
       <nav class="subnav" aria-label="On this page">
         <button type="button" data-go="l-cards" data-i18n="sn_lic">Licences</button>
         <button type="button" data-go="l-safe" data-i18n="sn_safe">Safety</button>
-        <button type="button" data-go="l-story" data-i18n="sn_story">Our journey</button>
+        <button type="button" data-go="l-story" data-i18n="sn_story">Our journey</button> <button type="button" data-go="l-legal" data-i18n="sn_legal">Legal</button>
       </nav>
     </div>
     <a class="spot" href="https://wegolden.com/licenses/" target="_blank" rel="noopener">
@@ -1384,11 +1390,23 @@ body{font-size:15.5px}
       <div class="bh"><h3 data-i18n="ad_h">Registered addresses</h3></div>
       <div class="grid3">
         <div class="info addr"><b>WeGolden (Pty) Ltd</b>Unit 8, 29 First Avenue East, Parktown North, Johannesburg, Gauteng 2193, South Africa</div>
-        <div class="info addr"><b>We Golden (PTY) LTD</b>Fomboni, Island of Mohéli, Union of Comoros</div>
+        <div class="info addr"><b>We Golden (PTY) LTD</b>Bonovo Road, Fomboni, Island of Mohéli, Union of Comoros</div>
         <div class="info addr"><b>Diretio Holding Ltd</b><span data-i18n="ad3">Payment agent, Limassol, Cyprus (HE 481457)</span></div>
       </div>
       <p class="tbl-note" data-i18n="rc_n">WeGolden does not offer services to residents of Vietnam, EEA countries, the USA, Israel, Russia, Japan, Canada, the UAE and some other jurisdictions.</p>
       <p class="lic-more"><a href="https://wegolden.com/licenses/" target="_blank" rel="noopener" data-i18n="lic_more">View full certificates on wegolden.com</a></p>
+    </div>
+  </div>
+</section>
+<section class="sec tint" id="l-legal">
+  <div class="wrap">
+    <div class="bh"><h3 data-i18n="lg_h">Legal documents</h3></div>
+    <p class="lead" data-i18n="lg_lead" style="margin:0 0 18px">Read the full documents on wegolden.com before you open an account.</p>
+    <div class="docs"><a href="https://wegolden.com/legal-compliance/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span data-i18n="lgd1">Risk Disclosure</span></a><a href="https://wegolden.com/legal-compliance/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span data-i18n="lgd2">Anti-Money Laundering Policy</span></a><a href="https://wegolden.com/legal-compliance/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span data-i18n="lgd3">Client Agreement</span></a><a href="https://wegolden.com/legal-compliance/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span data-i18n="lgd4">Disclosures and Risk Warning</span></a><a href="https://wegolden.com/legal-compliance/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span data-i18n="lgd5">Privacy Policy</span></a><a href="https://wegolden.com/legal-compliance/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span data-i18n="lgd6">Terms and Policies</span></a><a href="https://wegolden.com/legal-compliance/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span data-i18n="lgd7">IB Agreement</span></a><a href="https://wegolden.com/legal-compliance/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span data-i18n="lgd8">Complaints Handling Policy</span></a></div>
+    <div class="block">
+      <div class="bh"><h3 data-i18n="cmp_h">How complaints are handled</h3></div>
+      <div class="grid4"><div class="info"><span class="k" data-i18n="cp1k">24 h</span><p data-i18n="cp1">Acknowledgement with a Case ID, within 24 business hours</p></div><div class="info"><span class="k" data-i18n="cp2k">5 days</span><p data-i18n="cp2">Answer for straightforward cases, within 5 business days</p></div><div class="info"><span class="k" data-i18n="cp3k">8 weeks</span><p data-i18n="cp3">Maximum time for a final answer on complex cases, with progress updates</p></div><div class="info"><span class="k" data-i18n="cp4k">15 days</span><p data-i18n="cp4">Independent review by Compliance on request, within 15 business days</p></div></div>
+      <p class="tbl-note" data-i18n="cp_n">Free of charge. Submit by email to support.cambodia@wegolden.com, 24/7 live chat or the contact form. If you disagree with the outcome, you may refer it to the FSCA (FSP 53890).</p>
     </div>
   </div>
 </section>
@@ -1635,6 +1653,27 @@ body{font-size:15.5px}
   dlg.addEventListener('click',function(e){ if(e.target===dlg) dlg.close(); });
 
   var MS={
+    sn_legal:"ឯកសារច្បាប់",
+    lg_h:"ឯកសារច្បាប់",
+    lg_lead:"សូមអានឯកសារពេញលេញនៅលើ wegolden.com មុនពេលបើកគណនី។",
+    lgd1:"ការបង្ហាញហានិភ័យ",
+    lgd2:"គោលការណ៍ប្រឆាំងការលាងប្រាក់",
+    lgd3:"កិច្ចព្រមព្រៀងអតិថិជន",
+    lgd4:"ការបង្ហាញព័ត៌មាន និងការព្រមានហានិភ័យ",
+    lgd5:"គោលការណ៍ឯកជនភាព",
+    lgd6:"លក្ខខណ្ឌ និងគោលការណ៍",
+    lgd7:"កិច្ចព្រមព្រៀង IB",
+    lgd8:"គោលការណ៍ដោះស្រាយបណ្តឹង",
+    cmp_h:"របៀបដោះស្រាយបណ្តឹង",
+    cp1k:"24 ម៉ោង",
+    cp1:"ទទួលស្គាល់ការទទួលបាន ព្រមទាំងលេខ Case ID ក្នុងរយៈពេល 24 ម៉ោងធ្វើការ",
+    cp2k:"5 ថ្ងៃ",
+    cp2:"ចម្លើយសម្រាប់ករណីសាមញ្ញ ក្នុងរយៈពេល 5 ថ្ងៃធ្វើការ",
+    cp3k:"8 សប្តាហ៍",
+    cp3:"រយៈពេលអតិបរមាសម្រាប់ចម្លើយចុងក្រោយលើករណីស្មុគស្មាញ ដោយមានការជូនដំណឹងពីវឌ្ឍនភាព",
+    cp4k:"15 ថ្ងៃ",
+    cp4:"ការពិនិត្យឡើងវិញដោយឯករាជ្យពីផ្នែក Compliance តាមការស្នើសុំ ក្នុងរយៈពេល 15 ថ្ងៃធ្វើការ",
+    cp_n:"ឥតគិតថ្លៃ។ ដាក់បណ្តឹងតាមអ៊ីមែល support.cambodia@wegolden.com, Live chat 24/7 ឬទម្រង់ទំនាក់ទំនង។ ប្រសិនបើមិនយល់ស្របនឹងលទ្ធផល អ្នកអាចបញ្ជូនទៅ FSCA (FSP 53890)។",
     hdd0:"ពុធ 23 ធ្នូ",
     hdd1:"ព្រហ 24 ធ្នូ",
     hdd2:"សុក្រ 25 ធ្នូ",
@@ -1936,7 +1975,7 @@ body{font-size:15.5px}
     p_promo:"ប្រូម៉ូសិនសកលរបស់ WeGolden បើកសម្រាប់អ្នកជួញដូរកម្ពុជា។ លក្ខខណ្ឌសំខាន់ៗត្រូវបានសង្ខេប; លក្ខខណ្ឌពេញលេញត្រូវអនុវត្ត។",
     c_2026:"ចាប់ពីឥឡូវ – 31 ធ្នូ 2026",
     gf_s:"សាច់ប្រាក់ក្នុងមួយការដាក់ប្រាក់ $1,000",
-    gf_1:"ដាក់ប្រាក់តែម្តង $1,000 ឡើងទៅ គ្រប់ប្រភេទគណនី",
+    gf_1:"ដាក់ប្រាក់តែម្តង $1,000 ឡើងទៅ ក្នុងគណនី Fixed Spread ឬ ECN (មិនមែន Cent)",
     gf_2:"ជួញដូរ XAUUSD 18 lots (Fixed Spread) ឬ 30 lots (ECN) ក្នុងរយៈពេល 30 ថ្ងៃ",
     gf_3:"កើនជាជំហាន $1,000៖ $2,000 → $600 សម្រាប់ 36 lots",
     gf_4:"បង់ជាសមតុល្យពិត៖ អាចជួញដូរ ឬដកចេញបាន",
