@@ -1148,6 +1148,7 @@ body{font-size:15.5px}
       <details><summary data-i18n="fq4q">Which account should I start with?</summary><p data-i18n="fq4a">Cent to learn or test an EA with small capital, Fixed Spread for no-commission gold and FX trading, ECN for the tightest spreads and high volume.</p></details>
       <details><summary data-i18n="fq5q">Are the accounts swap-free?</summary><p data-i18n="fq5a">Yes. Cent, Fixed Spread and ECN accounts are swap-free by default, with no minimum deposit and no request needed; a fully verified (KYC) profile is required. Stock CFDs are excluded, and holding USDCAD, JPY crosses, gold, silver, oil, minor or exotic pairs over 5 calendar days counts as abuse.</p></details>
       <details><summary data-i18n="fq7q">Which accounts get the deposit bonus?</summary><p data-i18n="fq7a">Only Fixed Spread and ECN accounts: the 20% Tradable Bonus (up to $2,000) or the 100% Margin Bonus (up to $5,000). Cent accounts are not eligible. Both need a deposit above $100, a fully verified account and leverage at or below 1:1000, and work as margin only for 3 months.</p></details>
+      <details><summary data-i18n="fq8q">Is there a fee for inactive accounts?</summary><p data-i18n="fq8a">Yes. An account with no activity for 30 calendar days becomes dormant and is charged USD 10 every 30 days until it is reactivated or closed. A zero-balance account with no trading for 30 days may be archived until you ask to reactivate it.</p></details>
     </div>
   </div>
 </section>
@@ -1459,8 +1460,9 @@ body{font-size:15.5px}
             <tr><th scope="row">Diamond</th><td>$40,000</td><td>300 lots</td><td>12+</td><td class="hi">$1,000</td></tr>
           </tbody>
         </table></div>
-        <p class="tbl-note" data-i18n="ib_qn"><b>New qualified client:</b> makes their first WeGolden deposit that month through your link, completes KYC, deposits at least $150, trades at least 0.5 lots over at least 2 trading days, keeps the deposited principal in the account that month (profit withdrawals are fine) and has no trades closed in under 25 seconds. Clients on a shared IP are reviewed by Compliance, not disqualified automatically. These terms apply to all IBs, including existing partners, effective now.</p>
+        <p class="tbl-note" data-i18n="ib_qn"><b>New qualified client:</b> makes their first WeGolden deposit that month through your link, completes KYC, deposits at least $150, trades at least 0.5 lots over at least 2 trading days, keeps the deposited principal in the account that month (profit withdrawals are fine) and keeps the trading rules below. Clients on a shared IP are reviewed by Compliance, not disqualified automatically. These terms apply to all IBs, including existing partners, effective now.</p>
       <p class="tbl-note" data-i18n="ib_bn">Trading volume generated with deposit bonus funds (20% Tradable Bonus and 100% Margin Bonus) is not eligible for IB commission.</p>
+      <p class="tbl-note" data-i18n="ib_qt"><b>Qualified Trades (IB Agreement, section 8.2):</b> trades opened and closed in under 120 seconds are not Qualified Trades and earn no IB reward.</p>
       
   </div>
 </section>
@@ -1744,7 +1746,7 @@ body{font-size:15.5px}
     dd_usdt:"សាច់ប្រាក់ 1%",
     t_so_ecn:"Stop-out 20%",
     fq7a:"តែគណនី Fixed Spread និង ECN ប៉ុណ្ណោះ៖ 20% Tradable Bonus (រហូតដល់ $2,000) ឬ 100% Margin Bonus (រហូតដល់ $5,000)។ គណនី Cent មិនមានសិទ្ធិទេ។ ទាំងពីរតម្រូវឱ្យដាក់ប្រាក់លើស $100 គណនីបានផ្ទៀងផ្ទាត់ពេញលេញ និង Leverage មិនលើស 1:1000 ហើយប្រើបានតែជា Margin រយៈពេល 3 ខែ។",
-    fq7q:"តើគណនីណាខ្លះទទួលបានប្រាក់រង្វាន់ដាក់ប្រាក់?",
+    fq8q:"តើមានថ្លៃសេវាសម្រាប់គណនីអសកម្មទេ?",fq8a:"មាន។ គណនីដែលគ្មានសកម្មភាពរយៈពេល 30 ថ្ងៃប្រតិទិន នឹងក្លាយជាគណនីអសកម្ម (Dormant) ហើយត្រូវគិតថ្លៃ USD 10 រៀងរាល់ 30 ថ្ងៃ រហូតដល់គណនីត្រូវបានដំណើរការឡើងវិញ ឬបិទ។ គណនីដែលមានសមតុល្យសូន្យ ហើយគ្មានការជួញដូររយៈពេល 30 ថ្ងៃ អាចត្រូវដាក់ក្នុងបណ្ណសារ (Archived) រហូតដល់អ្នកស្នើសុំដំណើរការឡើងវិញ។",fq7q:"តើគណនីណាខ្លះទទួលបានប្រាក់រង្វាន់ដាក់ប្រាក់?",
     t_maxo:"ចំនួន Order អតិបរមា",
     t_execv:"Market / Limit",
     t_exec:"ប្រភេទការប្រតិបត្តិ",
@@ -1753,7 +1755,7 @@ body{font-size:15.5px}
     t_cfdlev:"Leverage CFD (មាស 1:500 និងផ្សេងៗ)",
     t_fxlevv:"អតិថិជនជ្រើសរើស រហូតដល់ 1:1000",
     t_fxlev:"Leverage Forex",
-    ib_bn:"បរិមាណជួញដូរដែលប្រើប្រាក់រង្វាន់ដាក់ប្រាក់ (20% Tradable Bonus និង 100% Margin Bonus) មិនមានសិទ្ធិទទួលកម្រៃជើងសារ IB ទេ។",
+    ib_qt:"<b>Qualified Trades (កិច្ចព្រមព្រៀង IB ផ្នែក 8.2)៖</b> ការជួញដូរដែលបើក និងបិទក្នុងរយៈពេលតិចជាង 120 វិនាទី មិនមែនជា Qualified Trades ទេ ហើយមិនទទួលបានរង្វាន់ IB ទេ។",ib_bn:"បរិមាណជួញដូរដែលប្រើប្រាក់រង្វាន់ដាក់ប្រាក់ (20% Tradable Bonus និង 100% Margin Bonus) មិនមានសិទ្ធិទទួលកម្រៃជើងសារ IB ទេ។",
     cp_c6b:"មើលលក្ខខណ្ឌ",
     cp_c5b:"គណនីបានផ្ទៀងផ្ទាត់",
     cp_c4b:"តែ ECN ឬ Fixed Spread; ជួញដូរ 80 ដង + បរិមាណ ≥ 40% នៃប្រាក់រង្វាន់",
@@ -2090,7 +2092,7 @@ body{font-size:15.5px}
     ib_c3:"បរិមាណ",
     ib_c4:"អតិថិជនថ្មីមានលក្ខណៈសម្បត្តិ",
     ib_c5:"រង្វាន់ប្រចាំខែ",
-    ib_qn:"<b>អតិថិជនថ្មីមានលក្ខណៈសម្បត្តិ៖</b> ដាក់ប្រាក់ជាលើកដំបូងនៅ WeGolden ក្នុងខែនោះតាមតំណរបស់អ្នក បំពេញ KYC ដាក់ប្រាក់យ៉ាងតិច $150 ជួញដូរយ៉ាងតិច 0.5 lots ក្នុងរយៈពេលយ៉ាងតិច 2 ថ្ងៃជួញដូរ រក្សាប្រាក់ដើមដែលបានដាក់ក្នុងគណនីពេញខែនោះ (ការដកប្រាក់ចំណេញអាចធ្វើបាន) និងគ្មានការជួញដូរដែលបិទក្នុងរយៈពេលតិចជាង 25 វិនាទី។ អតិថិជនដែលប្រើ IP រួមគ្នានឹងត្រូវពិនិត្យដោយផ្នែក Compliance មិនមែនដកសិទ្ធិដោយស្វ័យប្រវត្តិទេ។ លក្ខខណ្ឌទាំងនេះអនុវត្តចំពោះ IB ទាំងអស់ រួមទាំងដៃគូដែលមានស្រាប់ ចាប់ពីពេលនេះតទៅ។",
+    ib_qn:"<b>អតិថិជនថ្មីមានលក្ខណៈសម្បត្តិ៖</b> ដាក់ប្រាក់ជាលើកដំបូងនៅ WeGolden ក្នុងខែនោះតាមតំណរបស់អ្នក បំពេញ KYC ដាក់ប្រាក់យ៉ាងតិច $150 ជួញដូរយ៉ាងតិច 0.5 lots ក្នុងរយៈពេលយ៉ាងតិច 2 ថ្ងៃជួញដូរ រក្សាប្រាក់ដើមដែលបានដាក់ក្នុងគណនីពេញខែនោះ (ការដកប្រាក់ចំណេញអាចធ្វើបាន) និងគោរពតាមច្បាប់ជួញដូរខាងក្រោម។ អតិថិជនដែលប្រើ IP រួមគ្នានឹងត្រូវពិនិត្យដោយផ្នែក Compliance មិនមែនដកសិទ្ធិដោយស្វ័យប្រវត្តិទេ។ លក្ខខណ្ឌទាំងនេះអនុវត្តចំពោះ IB ទាំងអស់ រួមទាំងដៃគូដែលមានស្រាប់ ចាប់ពីពេលនេះតទៅ។",
     ibs_h:"របៀបដំណើរការ",
     ibs1h:"ដាក់ពាក្យ",
     ibs1:"ចុះឈ្មោះជា IB នៅ wegolden.com ឬទាក់ទងក្រុម WeGolden កម្ពុជា។",
